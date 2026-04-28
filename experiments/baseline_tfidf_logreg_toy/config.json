@@ -1,0 +1,36 @@
+{
+  "run_name": "baseline_tfidf_logreg_toy",
+  "seed": 42,
+  "dataset": {
+    "path": "tests/fixtures/toy_binary.csv",
+    "text_column": "text",
+    "label_column": "label",
+    "split_column": null,
+    "attack_column": "attack",
+    "id_column": "meta_id"
+  },
+  "split": {
+    "test_size": 0.25,
+    "val_size": 0.25,
+    "stratify": true
+  },
+  "features": {
+    "word_ngram_range": [1, 2],
+    "char_ngram_range": [3, 5],
+    "max_word_features": 5000,
+    "max_char_features": 5000,
+    "min_df": 1,
+    "max_df": 1.0,
+    "lowercase": true
+  },
+  "model": {
+    "C": 1.0,
+    "max_iter": 500,
+    "class_weight": "balanced",
+    "n_jobs": -1
+  },
+  "thresholds": {
+    "target_fpr": [0.01, 0.03, 0.05]
+  },
+  "output_dir": "experiments"
+}

@@ -1,0 +1,7 @@
+text,label,source,generator,attack,subset,meta_id,score_ai,prediction
+My answer disagrees with the statement because the assignment context was different in our seminar.,0,toy,human,clean,,h11,0.5393652655070574,0
+This essay presents a personal argument with concrete classroom examples and several uneven sentences.,0,toy,human,clean,,h0,0.5598035405022282,0
+This academic essay examines the multifaceted implications of the topic and provides a balanced conclusion.,1,toy,gpt,clean,,a8,0.5479430279856721,0
+This essay presents a personal argument with concrete classroom examples and several uneven sentences.,0,toy,human,clean,,h8,0.5598035405022282,0
+This academic essay examines the multifaceted implications of the topic and provides a balanced conclusion.,1,toy,gpt,clean,,a0,0.5479430279856721,0
+"In conclusion, the evidence demonstrates that the issue requires a nuanced and comprehensive approach.",1,toy,gpt,clean,,a9,0.6877746186737074,1

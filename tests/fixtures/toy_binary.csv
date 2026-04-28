@@ -1,0 +1,25 @@
+text,label,source,generator,attack,subset,meta_id
+"This essay presents a personal argument with concrete classroom examples and several uneven sentences.",0,toy,human,clean,,h0
+"I wrote this response after reading the prompt and added a specific memory from the course discussion.",0,toy,human,clean,,h1
+"The paragraph has informal transitions, one minor grammar issue, and a conclusion tied to my own experience.",0,toy,human,clean,,h2
+"My answer disagrees with the statement because the assignment context was different in our seminar.",0,toy,human,clean,,h3
+"This student text contains a few awkward phrases but uses details from a local academic task.",0,toy,human,clean,,h4
+"The essay argues from a first person perspective and includes an example from last week's lecture.",0,toy,human,clean,,h5
+"I changed my opinion in the second paragraph because the source material made the issue less simple.",0,toy,human,clean,,h6
+"The response is short, direct, and mixes formal claims with personal observations.",0,toy,human,clean,,h7
+"This academic essay examines the multifaceted implications of the topic and provides a balanced conclusion.",1,toy,gpt,clean,,a0
+"In conclusion, the evidence demonstrates that the issue requires a nuanced and comprehensive approach.",1,toy,gpt,clean,,a1
+"The generated response outlines several key factors, including social, educational, and technological dimensions.",1,toy,gpt,clean,,a2
+"Overall, this essay highlights the importance of responsible implementation and continued critical reflection.",1,toy,gpt,clean,,a3
+"A comprehensive analysis reveals that the benefits and drawbacks must be considered in equal measure.",1,toy,gpt,clean,,a4
+"The text provides a structured overview with an introduction, supporting arguments, and a concise conclusion.",1,toy,gpt,clean,,a5
+"This response emphasizes that stakeholders should collaborate to ensure ethical and effective outcomes.",1,toy,gpt,clean,,a6
+"Ultimately, the discussion shows that the topic remains complex and context dependent.",1,toy,gpt,clean,,a7
+"This essay presents a personal argument with concrete classroom examples and several uneven sentences.",0,toy,human,clean,,h8
+"I wrote this response after reading the prompt and added a specific memory from the course discussion.",0,toy,human,clean,,h9
+"The paragraph has informal transitions, one minor grammar issue, and a conclusion tied to my own experience.",0,toy,human,clean,,h10
+"My answer disagrees with the statement because the assignment context was different in our seminar.",0,toy,human,clean,,h11
+"This academic essay examines the multifaceted implications of the topic and provides a balanced conclusion.",1,toy,gpt,clean,,a8
+"In conclusion, the evidence demonstrates that the issue requires a nuanced and comprehensive approach.",1,toy,gpt,clean,,a9
+"The generated response outlines several key factors, including social, educational, and technological dimensions.",1,toy,gpt,clean,,a10
+"Overall, this essay highlights the importance of responsible implementation and continued critical reflection.",1,toy,gpt,clean,,a11

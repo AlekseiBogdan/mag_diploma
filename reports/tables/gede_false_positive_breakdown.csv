@@ -1,0 +1,41 @@
+run_id,label,group_column,group_value,negative_total,false_positives,group_fpr
+embedding_logreg,Embeddings + Logistic Regression,attack,llm_rewrite_human,178,14,0.07865168539325842
+embedding_logreg,Embeddings + Logistic Regression,attack,llm_improve_human,178,4,0.02247191011235955
+embedding_logreg,Embeddings + Logistic Regression,attack,clean,89,3,0.033707865168539325
+embedding_logreg,Embeddings + Logistic Regression,contribution_level,Rewrite-Human,178,14,0.07865168539325842
+embedding_logreg,Embeddings + Logistic Regression,contribution_level,Improved-Human,178,4,0.02247191011235955
+embedding_logreg,Embeddings + Logistic Regression,contribution_level,Human,89,3,0.033707865168539325
+embedding_logreg,Embeddings + Logistic Regression,dataset,persuade,125,18,0.144
+embedding_logreg,Embeddings + Logistic Regression,dataset,BAWE,320,3,0.009375
+embedding_logreg,Embeddings + Logistic Regression,generator,meta-llama/Llama-3.3-70B-Instruct,178,10,0.056179775280898875
+embedding_logreg,Embeddings + Logistic Regression,generator,gpt-4o-mini-2024-07-18,178,8,0.0449438202247191
+embedding_logreg,Embeddings + Logistic Regression,generator,human,89,3,0.033707865168539325
+main_rewrite_negative,Main: Rewrite-Human negative,attack,llm_rewrite_human,178,21,0.11797752808988764
+main_rewrite_negative,Main: Rewrite-Human negative,attack,llm_improve_human,178,4,0.02247191011235955
+main_rewrite_negative,Main: Rewrite-Human negative,attack,clean,89,0,0.0
+main_rewrite_negative,Main: Rewrite-Human negative,contribution_level,Rewrite-Human,178,21,0.11797752808988764
+main_rewrite_negative,Main: Rewrite-Human negative,contribution_level,Improved-Human,178,4,0.02247191011235955
+main_rewrite_negative,Main: Rewrite-Human negative,contribution_level,Human,89,0,0.0
+main_rewrite_negative,Main: Rewrite-Human negative,dataset,persuade,125,20,0.16
+main_rewrite_negative,Main: Rewrite-Human negative,dataset,BAWE,320,5,0.015625
+main_rewrite_negative,Main: Rewrite-Human negative,generator,meta-llama/Llama-3.3-70B-Instruct,178,14,0.07865168539325842
+main_rewrite_negative,Main: Rewrite-Human negative,generator,gpt-4o-mini-2024-07-18,178,11,0.06179775280898876
+main_rewrite_negative,Main: Rewrite-Human negative,generator,human,89,0,0.0
+no_rewrite_human,Exclude Rewrite-Human,attack,llm_improve_human,178,15,0.08426966292134831
+no_rewrite_human,Exclude Rewrite-Human,attack,clean,89,1,0.011235955056179775
+no_rewrite_human,Exclude Rewrite-Human,contribution_level,Improved-Human,178,15,0.08426966292134831
+no_rewrite_human,Exclude Rewrite-Human,contribution_level,Human,89,1,0.011235955056179775
+no_rewrite_human,Exclude Rewrite-Human,dataset,persuade,75,9,0.12
+no_rewrite_human,Exclude Rewrite-Human,dataset,BAWE,192,7,0.036458333333333336
+no_rewrite_human,Exclude Rewrite-Human,generator,gpt-4o-mini-2024-07-18,89,8,0.0898876404494382
+no_rewrite_human,Exclude Rewrite-Human,generator,meta-llama/Llama-3.3-70B-Instruct,89,7,0.07865168539325842
+no_rewrite_human,Exclude Rewrite-Human,generator,human,89,1,0.011235955056179775
+rewrite_positive,Rewrite-Human positive,attack,llm_improve_human,178,14,0.07865168539325842
+rewrite_positive,Rewrite-Human positive,attack,clean,89,0,0.0
+rewrite_positive,Rewrite-Human positive,contribution_level,Improved-Human,178,14,0.07865168539325842
+rewrite_positive,Rewrite-Human positive,contribution_level,Human,89,0,0.0
+rewrite_positive,Rewrite-Human positive,dataset,BAWE,192,8,0.041666666666666664
+rewrite_positive,Rewrite-Human positive,dataset,persuade,75,6,0.08
+rewrite_positive,Rewrite-Human positive,generator,gpt-4o-mini-2024-07-18,89,8,0.0898876404494382
+rewrite_positive,Rewrite-Human positive,generator,meta-llama/Llama-3.3-70B-Instruct,89,6,0.06741573033707865
+rewrite_positive,Rewrite-Human positive,generator,human,89,0,0.0

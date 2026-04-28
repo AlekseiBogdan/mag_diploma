@@ -1,0 +1,37 @@
+{
+  "run_name": "baseline_embedding_logreg_gede",
+  "seed": 42,
+  "dataset": {
+    "path": "data/processed/gede_binary.csv",
+    "text_column": "text",
+    "label_column": "label",
+    "split_column": null,
+    "group_column": "question_id",
+    "attack_column": "attack",
+    "id_column": "meta_id"
+  },
+  "split": {
+    "test_size": 0.15,
+    "val_size": 0.15,
+    "stratify": true
+  },
+  "embedding": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "device": "auto",
+    "batch_size": 32,
+    "normalize_embeddings": true,
+    "max_seq_length": 512,
+    "show_progress_bar": true
+  },
+  "model": {
+    "C": 1.0,
+    "max_iter": 2000,
+    "class_weight": "balanced",
+    "solver": "lbfgs"
+  },
+  "thresholds": {
+    "target_fpr": [0.01, 0.03, 0.05]
+  },
+  "output_dir": "experiments"
+}
+

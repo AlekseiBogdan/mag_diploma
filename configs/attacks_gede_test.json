@@ -1,0 +1,29 @@
+{
+  "input_path": "experiments/baseline_tfidf_logreg_gede/predictions_test.csv",
+  "output_path": "data/processed/gede_test_attacked.csv",
+  "text_column": "text",
+  "id_column": "meta_id",
+  "attack_column": "attack",
+  "drop_columns": ["score_ai", "prediction"],
+  "seed": 42,
+  "include_clean": true,
+  "attacks": [
+    {
+      "name": "unicode_whitespace_noise",
+      "zero_width_rate": 0.015,
+      "space_noise_rate": 0.10
+    },
+    {
+      "name": "spelling_noise",
+      "word_noise_rate": 0.03
+    },
+    {
+      "name": "punctuation_noise",
+      "punctuation_noise_rate": 0.15
+    },
+    {
+      "name": "paragraph_shuffle",
+      "sentences_per_block": 3
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+text,label,source,generator,attack,subset,meta_id,score_ai,prediction
+I changed my opinion in the second paragraph because the source material made the issue less simple.,0,toy,human,clean,,h6,0.4998960443484293,0
+"Overall, this essay highlights the importance of responsible implementation and continued critical reflection.",1,toy,gpt,clean,,a11,0.6769967039582953,0
+"Ultimately, the discussion shows that the topic remains complex and context dependent.",1,toy,gpt,clean,,a7,0.5506102517242932,0
+"The generated response outlines several key factors, including social, educational, and technological dimensions.",1,toy,gpt,clean,,a2,0.6785707453261628,0
+My answer disagrees with the statement because the assignment context was different in our seminar.,0,toy,human,clean,,h3,0.5393652655070574,0
+"The response is short, direct, and mixes formal claims with personal observations.",0,toy,human,clean,,h7,0.5419299201715093,0

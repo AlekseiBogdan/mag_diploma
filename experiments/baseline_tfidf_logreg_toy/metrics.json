@@ -1,0 +1,75 @@
+{
+  "run_name": "baseline_tfidf_logreg_toy",
+  "seed": 42,
+  "chosen_threshold_source": "validation target_fpr=0.03",
+  "chosen_threshold": 0.6877746186737074,
+  "rows": {
+    "train": 12,
+    "validation": 6,
+    "test": 6
+  },
+  "label_counts": {
+    "train": {
+      "0": 6,
+      "1": 6
+    },
+    "validation": {
+      "0": 3,
+      "1": 3
+    },
+    "test": {
+      "0": 3,
+      "1": 3
+    }
+  },
+  "validation": {
+    "threshold": 0.6877746186737074,
+    "accuracy": 0.6666666666666666,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "f1": 0.5,
+    "fpr": 0.0,
+    "fnr": 0.6666666666666666,
+    "tn": 3,
+    "fp": 0,
+    "fn": 2,
+    "tp": 1,
+    "roc_auc": 0.5555555555555556,
+    "pr_auc": 0.7333333333333334,
+    "ece_10_bins": 0.17784729730152513
+  },
+  "test": {
+    "threshold": 0.6877746186737074,
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.0,
+    "fnr": 1.0,
+    "tn": 3,
+    "fp": 0,
+    "fn": 3,
+    "tp": 0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "ece_10_bins": 0.2960390054111385
+  },
+  "test_by_attack": {
+    "clean": {
+      "threshold": 0.6877746186737074,
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "tn": 3,
+      "fp": 0,
+      "fn": 3,
+      "tp": 0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "ece_10_bins": 0.2960390054111385
+    }
+  }
+}

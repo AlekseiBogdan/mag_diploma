@@ -1,0 +1,7 @@
+| attack | fpr_raw | recall_raw | precision_raw | f1_raw | accuracy_raw | fp_raw | fn_raw | fpr_normalized | recall_normalized | precision_normalized | f1_normalized | accuracy_normalized | fp_normalized | fn_normalized | fpr_delta_normalized_minus_raw | recall_delta_normalized_minus_raw | precision_delta_normalized_minus_raw | f1_delta_normalized_minus_raw | accuracy_delta_normalized_minus_raw |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| clean | 0.0562 | 0.9426 | 0.9686 | 0.9554 | 0.9430 | 25 | 47 | 0.0562 | 0.9426 | 0.9686 | 0.9554 | 0.9430 | 25 | 47 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| paragraph_shuffle | 0.0562 | 0.9426 | 0.9686 | 0.9554 | 0.9430 | 25 | 47 | 0.0562 | 0.9426 | 0.9686 | 0.9554 | 0.9430 | 25 | 47 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| punctuation_noise | 0.0494 | 0.9414 | 0.9723 | 0.9566 | 0.9446 | 22 | 48 | 0.0494 | 0.9414 | 0.9723 | 0.9566 | 0.9446 | 22 | 48 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| spelling_noise | 0.0584 | 0.9438 | 0.9675 | 0.9555 | 0.9430 | 26 | 46 | 0.0584 | 0.9438 | 0.9675 | 0.9555 | 0.9430 | 26 | 46 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| unicode_whitespace_noise | 0.0449 | 0.9377 | 0.9746 | 0.9558 | 0.9438 | 20 | 51 | 0.0562 | 0.9426 | 0.9686 | 0.9554 | 0.9430 | 25 | 47 | 0.0112 | 0.0049 | -0.0060 | -0.0004 | -0.0008 |

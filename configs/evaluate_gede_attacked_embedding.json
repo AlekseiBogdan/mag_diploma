@@ -1,0 +1,12 @@
+{
+  "run_name": "baseline_embedding_logreg_gede_attacked_eval",
+  "input_path": "data/processed/gede_test_attacked.csv",
+  "trained_run_dir": "experiments/baseline_embedding_logreg_gede",
+  "text_column": "text",
+  "label_column": "label",
+  "group_column": "attack",
+  "normalize_text": false,
+  "output_dir": "experiments/baseline_embedding_logreg_gede_attacked_eval",
+  "report_table_path": "reports/tables/gede_embedding_attacked_by_attack.csv"
+}
+

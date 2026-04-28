@@ -1,0 +1,13 @@
+{
+  "run_name": "baseline_tfidf_logreg_gede_attacked_eval_normalized",
+  "input_path": "data/processed/gede_test_attacked.csv",
+  "model_path": "experiments/baseline_tfidf_logreg_gede/model.joblib",
+  "text_column": "text",
+  "label_column": "label",
+  "group_column": "attack",
+  "threshold": 0.6386243479096295,
+  "normalize_text": true,
+  "output_dir": "experiments/baseline_tfidf_logreg_gede_attacked_eval_normalized",
+  "report_table_path": "reports/tables/gede_tfidf_attacked_by_attack_normalized.csv"
+}
+

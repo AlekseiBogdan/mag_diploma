@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+!experiments/.gitkeep
+
+!reports/figures/.gitkeep
+!reports/tables/.gitkeep

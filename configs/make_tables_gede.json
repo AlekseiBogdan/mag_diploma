@@ -1,0 +1,46 @@
+{
+  "output_dir": "reports/tables",
+  "runs": [
+    {
+      "run_id": "main_rewrite_negative",
+      "label": "Main: Rewrite-Human negative",
+      "path": "experiments/baseline_tfidf_logreg_gede"
+    },
+    {
+      "run_id": "rewrite_positive",
+      "label": "Rewrite-Human positive",
+      "path": "experiments/baseline_tfidf_logreg_gede_rewrite_positive"
+    },
+    {
+      "run_id": "no_rewrite_human",
+      "label": "Exclude Rewrite-Human",
+      "path": "experiments/baseline_tfidf_logreg_gede_no_rewrite_human"
+    },
+    {
+      "run_id": "embedding_logreg",
+      "label": "Embeddings + Logistic Regression",
+      "path": "experiments/baseline_embedding_logreg_gede"
+    }
+  ],
+  "attacked_evals": [
+    {
+      "run_id": "tfidf_attacked_raw",
+      "label": "TF-IDF attacked test raw",
+      "path": "experiments/baseline_tfidf_logreg_gede_attacked_eval"
+    },
+    {
+      "run_id": "tfidf_attacked_normalized",
+      "label": "TF-IDF attacked test normalized",
+      "path": "experiments/baseline_tfidf_logreg_gede_attacked_eval_normalized"
+    },
+    {
+      "run_id": "embedding_attacked_raw",
+      "label": "Embedding attacked test raw",
+      "path": "experiments/baseline_embedding_logreg_gede_attacked_eval"
+    }
+  ],
+  "normalization_ablation": {
+    "raw_path": "experiments/baseline_tfidf_logreg_gede_attacked_eval/metrics_by_group.csv",
+    "normalized_path": "experiments/baseline_tfidf_logreg_gede_attacked_eval_normalized/metrics_by_group.csv"
+  }
+}
