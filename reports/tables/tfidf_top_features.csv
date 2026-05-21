@@ -1,0 +1,61 @@
+rank,direction,feature_family,feature,coefficient
+1,towards_ai,word,in conclusion,1.8216351692056652
+2,towards_ai,word,conclusion,1.603481950802698
+3,towards_ai,word,more,1.1889040144501644
+4,towards_ai,word,understanding,1.1650825993462304
+5,towards_ai,word,complex,1.1467098938023943
+6,towards_ai,word,for example,1.1124272340007286
+7,towards_ai,word,can,1.0723908457127072
+8,towards_ai,word,and the,1.0354050167509514
+9,towards_ai,word,ultimately,0.999628338880404
+10,towards_ai,word,conclusion the,0.9828961150450489
+11,towards_ai,word,human,0.9733509491379125
+12,towards_ai,word,conclusion while,0.9483089180325044
+13,towards_ai,word,in summary,0.9322197308429808
+14,towards_ai,word,complexities,0.9167996986847333
+15,towards_ai,word,understanding of,0.9167783486236666
+16,towards_ai,word,example,0.9141953127614031
+17,towards_ai,word,nuanced,0.9030582190814855
+18,towards_ai,word,moreover,0.8894630400030478
+19,towards_ai,word,summary,0.8804255082229274
+20,towards_ai,word,cultural,0.871418546526569
+21,towards_ai,word,also,0.868389409089709
+22,towards_ai,word,hand,0.8636544452128948
+23,towards_ai,char,"sion,",0.858004756591845
+24,towards_ai,word,sense of,0.8286912833776593
+25,towards_ai,word,while,0.8178200184749919
+26,towards_ai,char,mplex,0.8121454070038041
+27,towards_ai,char,plex,0.8018089544347863
+28,towards_ai,word,the complexities,0.7979123077848579
+29,towards_ai,word,between,0.7934491987273758
+30,towards_ai,word,not only,0.7872483862003488
+1,towards_human,word,will,-2.206019451662969
+2,towards_human,word,essay,-1.824102661290045
+3,towards_human,word,this essay,-1.6048251426425042
+4,towards_human,char,). ,-1.4074704850840178
+5,towards_human,word,there,-1.337056985189976
+6,towards_human,word,essay will,-1.280522571649874
+7,towards_human,word,examine,-1.27757694530192
+8,towards_human,word,what,-1.225181067639851
+9,towards_human,char,199,-1.171499825463485
+10,towards_human,char, 19,-1.1451886784977596
+11,towards_human,char,will ,-1.1203864055531774
+12,towards_human,word,first,-1.0663043967917314
+13,towards_human,char,", 1",-1.043642413316508
+14,towards_human,word,no,-1.0376775282139012
+15,towards_human,char,", 19",-1.027911856206356
+16,towards_human,char, 199,-1.0126719252545355
+17,towards_human,char, will,-1.012565973927205
+18,towards_human,char,will,-1.0114635752323569
+19,towards_human,word,will be,-1.0104935216024784
+20,towards_human,char,wil,-1.0099063830384372
+21,towards_human,word,he,-1.008440626847157
+22,towards_human,word,whether,-1.0079074260544354
+23,towards_human,char, wil,-1.0044039581902904
+24,towards_human,char,s (,-0.9904218455152352
+25,towards_human,word,when,-0.9758854973320408
+26,towards_human,char,ill ,-0.9498425283360016
+27,towards_human,word,or,-0.942762865316997
+28,towards_human,char,"."" ",-0.9326713244706384
+29,towards_human,word,explore,-0.9131950532712155
+30,towards_human,char,ll ,-0.9104272576964895

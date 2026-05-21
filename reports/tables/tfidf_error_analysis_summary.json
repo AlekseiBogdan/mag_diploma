@@ -1,0 +1,21 @@
+{
+  "rows": 1264,
+  "errors": 72,
+  "false_positives": 25,
+  "false_negatives": 47,
+  "outputs": [
+    "tfidf_calibration_bins.csv",
+    "tfidf_calibration_bins.md",
+    "tfidf_error_analysis_summary.json",
+    "tfidf_error_breakdown_by_group.csv",
+    "tfidf_error_breakdown_by_group.md",
+    "tfidf_error_contributions.csv",
+    "tfidf_error_contributions.md",
+    "tfidf_false_negative_examples.csv",
+    "tfidf_false_negative_examples.md",
+    "tfidf_false_positive_examples.csv",
+    "tfidf_false_positive_examples.md",
+    "tfidf_top_features.csv",
+    "tfidf_top_features.md"
+  ]
+}

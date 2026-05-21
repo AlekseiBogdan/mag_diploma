@@ -136,6 +136,49 @@ def save_confusion_matrices(model_frames: list[dict[str, Any]], output_dir: Path
         plt.close(fig)
 
 
+def save_reliability_diagram(model_frames: list[dict[str, Any]], output_dir: Path, plt, bins: int = 10) -> None:
+    fig, ax = plt.subplots(figsize=(6.4, 4.8))
+    edges = np.linspace(0.0, 1.0, bins + 1)
+
+    for item in model_frames:
+        df = item["predictions"]
+        y_true = df["label"].astype(int).to_numpy()
+        y_score = df["score_ai"].to_numpy()
+        mean_scores = []
+        empirical_rates = []
+        for low, high in zip(edges[:-1], edges[1:]):
+            if high == 1.0:
+                mask = (y_score >= low) & (y_score <= high)
+            else:
+                mask = (y_score >= low) & (y_score < high)
+            if not np.any(mask):
+                continue
+            mean_scores.append(float(y_score[mask].mean()))
+            empirical_rates.append(float(y_true[mask].mean()))
+
+        ece = item["metrics"]["test"].get("ece_10_bins")
+        suffix = f", ECE={ece:.3f}" if ece is not None else ""
+        ax.plot(
+            mean_scores,
+            empirical_rates,
+            marker="o",
+            linewidth=2,
+            label=f"{item['label']}{suffix}",
+        )
+
+    ax.plot([0, 1], [0, 1], linestyle="--", color="#8c8c8c", linewidth=1, label="Perfect calibration")
+    ax.set_title("Reliability Diagram on GEDE Test")
+    ax.set_xlabel("Mean predicted AI score")
+    ax.set_ylabel("Empirical AI rate")
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, 1)
+    ax.grid(alpha=0.25)
+    ax.legend(loc="lower right")
+    fig.tight_layout()
+    fig.savefig(output_dir / "gede_reliability_diagram.png")
+    plt.close(fig)
+
+
 def save_robustness_bars(robustness_path: Path, output_dir: Path, plt) -> None:
     if not robustness_path.exists():
         return
@@ -208,6 +251,7 @@ def main() -> None:
     save_pr_curve(model_frames, output_dir, plt)
     save_score_distributions(model_frames, output_dir, plt)
     save_confusion_matrices(model_frames, output_dir, plt)
+    save_reliability_diagram(model_frames, output_dir, plt)
     save_robustness_bars(Path(cfg["robustness_table"]), output_dir, plt)
 
     outputs = sorted(path.name for path in output_dir.glob("*.png"))

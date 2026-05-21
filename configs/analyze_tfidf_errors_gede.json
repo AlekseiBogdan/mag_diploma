@@ -1,0 +1,12 @@
+{
+  "model_path": "experiments/baseline_tfidf_logreg_gede/model.joblib",
+  "predictions_path": "experiments/baseline_tfidf_logreg_gede/predictions_test.csv",
+  "output_dir": "reports/tables",
+  "text_column": "text",
+  "label_column": "label",
+  "top_n_features": 30,
+  "top_k_local_features": 8,
+  "examples_per_type": 12,
+  "excerpt_chars": 420,
+  "calibration_bins": 10
+}
